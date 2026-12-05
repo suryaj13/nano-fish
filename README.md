@@ -1,6 +1,6 @@
 # nano-fish
 
-**A tiny chess engine you can watch think.** Alpha-beta search in about 600 lines of plain JavaScript. Play it in your browser, and see the exact game tree it searched, including the branches it proved it never needed to look at.
+**A tiny chess engine you can watch think.** Alpha-beta search in under 600 lines of plain JavaScript. Play it in your browser, and see the exact game tree it searched, including the branches it proved it never needed to look at.
 
 **[▶ play it live](https://suryaj13.github.io/nano-fish/)** · no install, no server · poker sibling: [nano-solver](https://github.com/suryaj13/nano-solver)
 
