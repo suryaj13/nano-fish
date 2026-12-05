@@ -1,0 +1,147 @@
+{
+  "node": "v22.23.5",
+  "perft": {
+    "depth": 5,
+    "leaves": 4865609,
+    "ms": 772.629376,
+    "nps": 6297468.29610579
+  },
+  "position": "r1bq1rk1/pppp1ppp/2n2n2/2b1p3/2B1P3/2NP1N2/PPP2PPP/R1BQ1RK1 w - - 4 6",
+  "table": [
+    {
+      "depth": 1,
+      "minimax": {
+        "nodes": 41,
+        "ms": 0.652849999999944
+      },
+      "+ alpha-beta": {
+        "nodes": 39,
+        "ms": 0.21927499999992506
+      },
+      "+ move ordering": {
+        "nodes": 39,
+        "ms": 0.3068309999999883
+      },
+      "+ transposition table": {
+        "nodes": 39,
+        "ms": 0.2511010000000624
+      },
+      "+ null-move pruning": {
+        "nodes": 39,
+        "ms": 0.07850499999995009
+      }
+    },
+    {
+      "depth": 2,
+      "minimax": {
+        "nodes": 1434,
+        "ms": 1.210154999999986
+      },
+      "+ alpha-beta": {
+        "nodes": 796,
+        "ms": 0.7033679999999549
+      },
+      "+ move ordering": {
+        "nodes": 277,
+        "ms": 0.8406499999999824
+      },
+      "+ transposition table": {
+        "nodes": 316,
+        "ms": 0.6336269999999331
+      },
+      "+ null-move pruning": {
+        "nodes": 316,
+        "ms": 0.5831029999999373
+      }
+    },
+    {
+      "depth": 3,
+      "minimax": {
+        "nodes": 54893,
+        "ms": 35.1693580000001
+      },
+      "+ alpha-beta": {
+        "nodes": 5144,
+        "ms": 3.213549999999941
+      },
+      "+ move ordering": {
+        "nodes": 2533,
+        "ms": 2.992330000000038
+      },
+      "+ transposition table": {
+        "nodes": 2837,
+        "ms": 3.6390850000000228
+      },
+      "+ null-move pruning": {
+        "nodes": 2837,
+        "ms": 4.056760000000054
+      }
+    },
+    {
+      "depth": 4,
+      "minimax": {
+        "nodes": 1933194,
+        "ms": 1246.4642810000003
+      },
+      "+ alpha-beta": {
+        "nodes": 73359,
+        "ms": 50.25596099999984
+      },
+      "+ move ordering": {
+        "nodes": 19877,
+        "ms": 32.21983900000032
+      },
+      "+ transposition table": {
+        "nodes": 20775,
+        "ms": 30.585430000000088
+      },
+      "+ null-move pruning": {
+        "nodes": 18352,
+        "ms": 29.66296599999987
+      }
+    },
+    {
+      "depth": 5,
+      "minimax": {
+        "nodes": 74209976,
+        "ms": 47591.080777
+      },
+      "+ alpha-beta": {
+        "nodes": 680496,
+        "ms": 439.12655800000357
+      },
+      "+ move ordering": {
+        "nodes": 182986,
+        "ms": 235.15060699999594
+      },
+      "+ transposition table": {
+        "nodes": 134784,
+        "ms": 161.17587600000115
+      },
+      "+ null-move pruning": {
+        "nodes": 67289,
+        "ms": 83.56331800000044
+      }
+    },
+    {
+      "depth": 6,
+      "+ alpha-beta": {
+        "nodes": 8055302,
+        "ms": 5912.058317000003
+      },
+      "+ move ordering": {
+        "nodes": 1240222,
+        "ms": 2460.9404150000046
+      },
+      "+ transposition table": {
+        "nodes": 830914,
+        "ms": 1454.7709639999957
+      },
+      "+ null-move pruning": {
+        "nodes": 165961,
+        "ms": 228.65957000000344
+      },
+      "minimax": null
+    }
+  ]
+}
